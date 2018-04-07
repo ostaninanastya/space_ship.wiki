@@ -1,6 +1,4 @@
-## Prerequisites
-
-### mongo server
+# mongo server
 
 Для установки на Ubuntu:
 
@@ -9,7 +7,7 @@
     sudo apt-get update
     sudo apt-get install -y mongodb-org
 
-### cassandra server
+# cassandra server
 
 Для установки из debian packages (**изменить версию с 311x на актуальную**)
 
@@ -19,7 +17,7 @@
     sudo apt-key adv --keyserver pool.sks-keyservers.net --recv-key A278B781FE4B2BDA
     sudo apt-get install cassandra
 
-### neo4j server
+# neo4j server
 
 Установка производится так:
 
@@ -28,7 +26,7 @@
     sudo apt update
     sudo apt install neo4j
 
-#### cassandra-driver
+# cassandra-driver
 
 Модуль для python, с помощью которого идет взаимодействие с БД
 
@@ -36,7 +34,7 @@
 
     pip install cassandra-driver
 
-### pymongo
+# pymongo
 
 Модуль для python, с помощью которого идет взаимодействие с базой данных, содержащей информацию о корабле (работающей на технологии Mongo DB) для обеспечения консистентности хранимых данных при их изменении
 
@@ -44,7 +42,7 @@
     
     pip install pymongo
 
-### py2neo
+# py2neo
 
 Модуль для python, с помощью которого идет взаимодействие с базой данных, содержащей информацию об организации деятельности экипажа (работающей на технологии neo4j) для обеспечения консистентности хранимых данных при их изменении
 
@@ -52,7 +50,7 @@
 
     pip install py2neo
 
-### neomodel
+# neomodel
 
 ODM для python, с помощью которого идет взаимодействие с neo4j
 
@@ -60,7 +58,7 @@ ODM для python, с помощью которого идет взаимоде�
 
     pip install neomodel
 
-### maven
+# maven
 
 Система сборки для создания jar-архива с пользовательскими функциями для neo4j
 
