@@ -1,1 +1,0 @@
-The document describes the main points needed for base understanding of the project. It is outlined, what is necessary for successful running the system as well as how the project is organised internally.
